@@ -1,0 +1,86 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env.local
+frontend/.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+ENV/
+
+# Node / Next.js
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+out/
+frontend/out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IdeaGraph runtime data
+storage/
+backend/storage/
+data/
+
+# Uploaded, parsed, vector, and exported artifacts
+uploads/
+parsed/
+vector_store/
+exports/
+*.db
+*.sqlite
+*.sqlite3
+
+# Offline collector data and generated files
+data_collector/
+
+# User-provided source files and generated documents
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.docx
+*.pdf
+*.txt
+
+# Keep repository docs and examples trackable
+!README.md
+!backend/requirements.txt
+!backend/.env.example
+!frontend/.env.example
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Build outputs
+dist/
+build/
+coverage/
+
