@@ -36,8 +36,6 @@ frontend/
 1. 进入 `backend`
 2. 安装依赖：`pip install -r requirements.txt`
 3. 启动服务：`uvicorn app.main:app --reload`
-#  修改前端端口后要同步修改后端可访问： set ALLOWED_ORIGINS=http://localhost:3001 
-# uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 
 前端：
 
